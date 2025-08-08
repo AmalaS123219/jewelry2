@@ -1,0 +1,211 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-section {
+  background: #fff5b7 url("https://www.transparenttextures.com/patterns/diamond-upholstery.png");
+}
+
+.hero-text h2 {
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.hero-image img {
+  max-width: 300px;
+  border-radius: 16px;
+}
+
+.category-section img {
+  height: 200px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+.wishlist i {
+  color: #dc3545;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.wishlist i:hover {
+  transform: scale(1.2);
+}
+
+.card-title {
+  margin-bottom: 0.25rem;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+/* Background pattern for sparkle deal */
+.bg-pattern {
+  background-color: #fff176;
+  background-image: repeating-linear-gradient(
+    45deg,
+    #f5f5dc,
+    #f5f5dc 2px,
+    transparent 2px,
+    transparent 12px
+  );
+  border: 1px solid #eee;
+}
+/* Styling for text and button in each section */
+h5 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.text-muted {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.btn-success {
+  font-size: 0.9rem;
+}
+
+/* Adjust image layout on smaller screens */
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Optional: Add some spacing between the two sections */
+.my-5 {
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+/* Services Section */
+.card-body h5 {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.card-body p {
+  font-size: 1rem;
+}
+
+/* Customer Stories Section */
+.card-body p {
+  font-size: 1rem;
+  font-style: italic;
+}
+
+.blockquote-footer {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.card-footer {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+@media (max-width: 768px) {
+  .card-body p {
+    font-size: 0.9rem;
+  }
+}
+/* Profile Image Styling */
+/* Larger quote text */
+.quote-text {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #333;
+}
+
+/* Profile image size */
+.profile-img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border: 2px solid #ddd;
+}
+/* Optional styling for Accordion items */
+.accordion-button {
+  font-size: 1.1rem;
+  padding: 1rem;
+}
+
+.accordion-body {
+  font-size: 1rem;
+  padding: 1rem;
+  background-color: #f9f9f9;
+}
+
+/* Optional: Accordion colors */
+.accordion-button:not(.collapsed) {
+  background-color: #e7f1ff;
+  color: black;
+}
+
+.accordion-button.collapsed {
+  background-color: #ffffff;
+  color: black;
+}
+
+/* Adjust font sizes and padding for smaller screens */
+@media (max-width: 768px) {
+  .accordion-button {
+    font-size: 1rem;
+    padding: 0.75rem;
+  }
+
+  .accordion-body {
+    font-size: 0.9rem;
+    padding: 0.75rem;
+  }
+}
+/* Styling for footer */
+/* Footer Links Styling */
+footer ul li {
+  margin-bottom: 45px; /* Increase gap between links */
+}
+
+footer h5 {
+  font-weight: bold;
+}
+footer ul li a
+{
+  text-decoration: none;
+}
+footer .row {
+  border-top: 1px solid #dee2e6;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+footer p {
+  font-size: 0.9rem;
+}
+
+/* Optional: Adjust layout for smaller screens */
+@media (max-width: 768px) {
+  footer .col-md-2 {
+    margin-bottom: 20px;
+  }
+}

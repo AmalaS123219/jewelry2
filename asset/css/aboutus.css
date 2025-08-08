@@ -1,0 +1,31 @@
+ 
+/* Option 1: Force wider width */
+
+
+footer ul li {
+  margin-bottom: 45px; /* Increase gap between links */
+}
+
+footer h5 {
+  font-weight: bold;
+}
+footer ul li a
+{
+  text-decoration: none;
+}
+footer .row {
+  border-top: 1px solid #dee2e6;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+footer p {
+  font-size: 0.9rem;
+}
+
+/* Optional: Adjust layout for smaller screens */
+@media (max-width: 768px) {
+  footer .col-md-2 {
+    margin-bottom: 20px;
+  }
+}

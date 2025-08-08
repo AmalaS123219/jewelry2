@@ -1,0 +1,93 @@
+ body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .navbar-brand img {
+      height: 24px;
+      margin-right: 8px;
+    }
+
+    .thumbnail-img {
+      width: 70px;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+
+    .main-img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .product-info h4 {
+      font-weight: bold;
+    }
+
+    .custom-btn {
+      background-color: #28a745;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .color-dot {
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 5px;
+      border: 2px solid #ccc;
+      cursor: pointer;
+    }
+
+    .color-dot.active {
+      border: 2px solid #000;
+    }
+
+    .video-thumb {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .video-thumb img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .video-thumb i {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 3rem;
+      color: white;
+    }
+    footer ul li {
+  margin-bottom: 45px; /* Increase gap between links */
+}
+
+footer h5 {
+  font-weight: bold;
+}
+footer ul li a
+{
+  text-decoration: none;
+}
+footer .row {
+  border-top: 1px solid #dee2e6;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+footer p {
+  font-size: 0.9rem;
+}
+
+/* Optional: Adjust layout for smaller screens */
+@media (max-width: 768px) {
+  footer .col-md-2 {
+    margin-bottom: 20px;
+  }
+}

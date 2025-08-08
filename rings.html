@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mega Jewellery</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="asset/css/rings.css">
+    
+
+  
+</head>
+<body>
+
+  <!-- Header -->
+ <header class="bg-white py-3 border-bottom">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="logo fw-bold text-warning">💎 Mega Jewellery</div>
+        <nav>
+          <a href="index.html" class="mx-2 text-dark text-decoration-none">Home</a>
+          <a href="aboutus.html" class="mx-2 text-dark text-decoration-none">About us</a>
+          <a href="collections.html" class="mx-2 text-dark text-decoration-none">Rental</a>
+          <a href="contact.html" class="mx-2 text-dark text-decoration-none">Contact</a>
+        </nav>
+       <div class="d-flex gap-2">
+  <a href="collections.html" class="text-decoration-none text-dark">
+    <i class="bi bi-search"></i>
+  </a>
+  <a href="signup.html" class="text-decoration-none text-dark">
+    <i class="bi bi-person"></i>
+  </a>
+  <a href="product.html" class="text-decoration-none text-dark">
+    <i class="bi bi-bag"></i>
+  </a>
+</div>
+
+      </div>
+    </header>
+
+  <!-- Hero Section -->
+  <div class="hero-image text-center text-white py-5">
+    <div style="background-image: url('img/79e41554-9d8f-4eb7-a871-a27bc57f39ea.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;"
+     class="text-center text-white py-5">
+  <h1 class="display-4">Rings</h1>
+</div>
+
+    <h1 class="display-4">Rings</h1>
+  </div>
+
+  <div class="container-fluid">
+    <div class="row">
+      <!-- Filter Panel -->
+      <div id="filterPanel" class="filter-panel">
+        <h5 class="mt-3">Filter</h5>
+        <hr>
+        <!-- Categories -->
+        <div class="mb-3">
+          <div class="filter-header">Categories</div>
+          <button class="btn filter-btn-block" data-filter="rings">Rings</button>
+          <button class="btn filter-btn-block" data-filter="necklaces">Necklaces</button>
+          <button class="btn filter-btn-block" data-filter="earrings">Earrings</button>
+          <button class="btn filter-btn-block" data-filter="bracelets">Bracelets</button>
+          <button class="btn filter-btn-block" data-filter="jewelry sets">Jewelry Sets</button>
+        </div>
+
+        <!-- Materials -->
+        <div class="mb-3">
+          <div class="filter-header">Materials</div>
+          <button class="btn filter-btn-block" data-filter="gold">Gold</button>
+          <button class="btn filter-btn-block" data-filter="silver">Silver</button>
+          <button class="btn filter-btn-block" data-filter="platinum">Platinum</button>
+          <button class="btn filter-btn-block" data-filter="copper">Copper</button>
+          <button class="btn filter-btn-block" data-filter="brass">Brass</button>
+        </div>
+
+        <!-- Price -->
+        <div class="mb-3">
+          <div class="filter-header">Price</div>
+          <button class="btn filter-btn-block" data-filter="under ₹2,000">Under ₹2,000</button>
+          <button class="btn filter-btn-block" data-filter="medium ₹4,000">Medium ₹4,000</button>
+          <button class="btn filter-btn-block" data-filter="over ₹6,000">Over ₹6,000</button>
+        </div>
+
+        <!-- Gender -->
+        <div class="mb-3">
+          <div class="filter-header">Gender</div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="genderFilter" id="men" value="men">
+            <label class="form-check-label" for="men">Men</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="genderFilter" id="women" value="women">
+            <label class="form-check-label" for="women">Women</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Gallery -->
+      <div class="col-12 col-md-9 offset-md-3 pt-3">
+        <div class="row" id="productGallery">
+          <!-- 12 products -->
+          <!-- Note: data-* attributes are lowercase, match filters -->
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="rings" data-material="silver" data-price="under ₹2,000" data-gender="women">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Luna Diamond Solitaire Ring">
+              <div class="card-body">
+                <h6 class="card-title">Luna Diamond Solitaire Ring</h6>
+                <p class="card-text text-muted">₹480 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="necklaces" data-material="gold" data-price="medium ₹4,000" data-gender="women">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Gold Necklace">
+              <div class="card-body">
+                <h6 class="card-title">Elegant Gold Necklace</h6>
+                <p class="card-text text-muted">₹3,500 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="earrings" data-material="platinum" data-price="over ₹6,000" data-gender="women">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Platinum Earrings">
+              <div class="card-body">
+                <h6 class="card-title">Platinum Hoop Earrings</h6>
+                <p class="card-text text-muted">₹6,800 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="bracelets" data-material="copper" data-price="under ₹2,000" data-gender="men">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Copper Bracelet">
+              <div class="card-body">
+                <h6 class="card-title">Copper Cuff Bracelet</h6>
+                <p class="card-text text-muted">₹1,200 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="jewelry sets" data-material="gold" data-price="over ₹6,000" data-gender="women">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Gold Jewelry Set">
+              <div class="card-body">
+                <h6 class="card-title">Royal Gold Jewelry Set</h6>
+                <p class="card-text text-muted">₹7,200 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="rings" data-material="brass" data-price="medium ₹4,000" data-gender="men">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Brass Ring">
+              <div class="card-body">
+                <h6 class="card-title">Brass Signet Ring</h6>
+                <p class="card-text text-muted">₹4,000 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="necklaces" data-material="silver" data-price="under ₹2,000" data-gender="women">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Silver Necklace">
+              <div class="card-body">
+                <h6 class="card-title">Silver Charm Necklace</h6>
+                <p class="card-text text-muted">₹1,900 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="earrings" data-material="gold" data-price="medium ₹4,000" data-gender="women">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Gold Earrings">
+              <div class="card-body">
+                <h6 class="card-title">Gold Drop Earrings</h6>
+                <p class="card-text text-muted">₹3,800 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="bracelets" data-material="platinum" data-price="over ₹6,000" data-gender="men">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Platinum Bracelet">
+              <div class="card-body">
+                <h6 class="card-title">Platinum Link Bracelet</h6>
+                <p class="card-text text-muted">₹6,500 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="jewelry sets" data-material="silver" data-price="under ₹2,000" data-gender="women">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Silver Jewelry Set">
+              <div class="card-body">
+                <h6 class="card-title">Silver Elegance Set</h6>
+                <p class="card-text text-muted">₹1,800 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="rings" data-material="gold" data-price="medium ₹4,000" data-gender="men">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Gold Ring">
+              <div class="card-body">
+                <h6 class="card-title">Gold Classic Band</h6>
+                <p class="card-text text-muted">₹4,200 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-sm-6 col-md-4 mb-4 product-item" data-category="rings" data-material="gold" data-price="medium ₹4,000" data-gender="men">
+            <div class="card">
+              <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" class="card-img-top" alt="Gold Ring">
+              <div class="card-body">
+                <h6 class="card-title">Gold Classic Band</h6>
+                <p class="card-text text-muted">₹4,200 /day</p>
+                <button class="btn btn-success btn-sm rent-btn">Rent Now</button>
+                <button class="btn btn-outline-danger btn-sm like-btn">♥</button>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+
+    </div>
+  </div>
+<footer class="footer container-fluid">
+  <div class="row">
+    <div class="col-12 col-md-3 mb-4">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L15 8H9L12 2Z M12 22L9 16H15L12 22Z M2 12L8 15V9L2 12Z M22 12L16 9V15L22 12Z M5 5L7 7L5 9L3 7L5 5Z M19 5L21 7L19 9L17 7L19 5Z M5 19L7 17L5 15L3 17L5 19Z M19 19L21 17L19 15L17 17L19 19Z"></path></svg>
+        <span>Mega Jewellery</span>
+      </div>
+      <p class="desc">Exquisite jewelry crafted with passion, precision, and the finest materials for life's most precious moments.</p>
+    </div>
+
+    <div class="col-6 col-md-3 mb-3">
+      <p class="section-title">Collections</p>
+      <ul class="list-unstyled">
+        <li><a href="#">Diamond Collection</a></li>
+        <li><a href="#">Gemstone Collection</a></li>
+        <li><a href="#">Pearl Collection</a></li>
+        <li><a href="#">Wedding & Engagement</a></li>
+        <li><a href="#">Limited Editions</a></li>
+      </ul>
+    </div>
+
+    <div class="col-6 col-md-3 mb-3">
+      <p class="section-title">Customer Care</p>
+      <ul class="list-unstyled">
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Shipping & Returns</a></li>
+        <li><a href="#">Care & Maintenance</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Warranty</a></li>
+      </ul>
+    </div>
+
+    <div class="col-12 col-md-3 mb-3">
+      <p class="section-title">About</p>
+      <ul class="list-unstyled">
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Craftsmanship</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+  </div>
+  <hr />
+  <p class="text-center mb-0">© 2025 Mega Jewellery. All rights reserved.</p>
+</footer>
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+  const filterPanel = document.getElementById('filterPanel');
+  const rentButtons = document.querySelectorAll('.rent-btn');
+  const likeButtons = document.querySelectorAll('.like-btn');
+
+  // Show/hide filter panel only on Rent Now or Like click
+  [...rentButtons, ...likeButtons].forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterPanel.classList.toggle('active');
+    });
+  });
+
+  // State of active filters
+  const activeFilters = {
+    category: null,
+    material: null,
+    price: null,
+    gender: null,
+  };
+
+  // Helper: map filter group titles to keys in activeFilters object
+  const groupMap = {
+    'categories': 'category',
+    'materials': 'material',
+    'price': 'price',
+  };
+
+  // Apply filters to products
+  function applyFilters() {
+    const products = document.querySelectorAll('.product-item');
+
+    products.forEach(product => {
+      const category = product.getAttribute('data-category').toLowerCase();
+      const material = product.getAttribute('data-material').toLowerCase();
+      const price = product.getAttribute('data-price').toLowerCase();
+      const gender = product.getAttribute('data-gender').toLowerCase();
+
+      const matchCategory = !activeFilters.category || category === activeFilters.category;
+      const matchMaterial = !activeFilters.material || material === activeFilters.material;
+      const matchPrice = !activeFilters.price || price === activeFilters.price;
+      const matchGender = !activeFilters.gender || gender === activeFilters.gender;
+
+      if (matchCategory && matchMaterial && matchPrice && matchGender) {
+        product.style.display = 'block';
+      } else {
+        product.style.display = 'none';
+      }
+    });
+  }
+
+  // Filter buttons (category, material, price)
+  const filterButtons = document.querySelectorAll('.filter-btn-block');
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const filterValue = button.getAttribute('data-filter').toLowerCase();
+
+      // Get group name by checking closest parent div with class mb-3 and .filter-header inside it
+      const groupDiv = button.closest('div.mb-3');
+      const groupTitleRaw = groupDiv.querySelector('.filter-header').textContent.toLowerCase();
+      const groupKey = groupMap[groupTitleRaw];
+
+      if (!groupKey) return; // ignore if not category/material/price
+
+      // Toggle active filter button (allow only one active per group)
+      if (activeFilters[groupKey] === filterValue) {
+        // Same filter clicked again = remove filter
+        activeFilters[groupKey] = null;
+        button.classList.remove('active-filter-btn');
+      } else {
+        // Remove active from siblings in this group
+        groupDiv.querySelectorAll('.filter-btn-block').forEach(btn => btn.classList.remove('active-filter-btn'));
+        // Set new filter active
+        activeFilters[groupKey] = filterValue;
+        button.classList.add('active-filter-btn');
+      }
+
+      applyFilters();
+    });
+  });
+
+  // Gender radio buttons (separate logic)
+  const genderRadios = document.querySelectorAll('input[name="genderFilter"]');
+  genderRadios.forEach(radio => {
+    radio.addEventListener('change', () => {
+      if (radio.checked) {
+        activeFilters.gender = radio.value.toLowerCase();
+      } else {
+        activeFilters.gender = null;
+      }
+      applyFilters();
+    });
+  });
+});
+
+  </script>
+</body>
+</html>

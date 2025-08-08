@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Jewellery</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="asset/css/collections.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="bg-white py-3 border-bottom">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="logo fw-bold text-warning">💎 Mega Jewellery</div>
+        <nav>
+          <a href="index.html" class="mx-2 text-dark text-decoration-none">Home</a>
+          <a href="aboutus.html" class="mx-2 text-dark text-decoration-none">About us</a>
+          <a href="collections.html" class="mx-2 text-dark text-decoration-none">Rental</a>
+          <a href="contact.html" class="mx-2 text-dark text-decoration-none">Contact</a>
+        </nav>
+       <div class="d-flex gap-2">
+  <a href="collections.html" class="text-decoration-none text-dark">
+    <i class="bi bi-search"></i>
+  </a>
+  <a href="signup.html" class="text-decoration-none text-dark">
+    <i class="bi bi-person"></i>
+  </a>
+  <a href="product.html" class="text-decoration-none text-dark">
+    <i class="bi bi-bag"></i>
+  </a>
+</div>
+
+      </div>
+    </header>
+
+<!-- Hero Section -->
+<div class="hero-section">
+    <div style="background-image: url('img/89b0dabd-a869-404a-8622-ff9a7a669af4.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;"
+     class="text-center text-white py-5">
+  <h1 class="display-4">Rings</h1>
+</div>
+
+    <h1>Collections</h1>
+</div>
+   <div class="container-fluid">
+        <!-- Breadcrumb -->
+        <div class="row">
+            <div class="col-12">
+                <nav aria-label="breadcrumb" class="mt-3">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="#" class="text-decoration-none">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Collections</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- Sidebar Filters -->
+            <div class="col-lg-3 col-md-4">
+                <div class="filter-sidebar">
+                    <h5 class="filter-title">Filter</h5>
+                    
+                    <!-- Categories -->
+                    <div class="filter-section">
+                        <div class="filter-header highlighted">Categories</div>
+                        <ul class="filter-list">
+                            <li><a href="#" class="filter-link">Rings</a></li>
+                            <li><a href="#" class="filter-link">Necklaces</a></li>
+                            <li><a href="#" class="filter-link">Earrings</a></li>
+                            <li><a href="#" class="filter-link">Bracelets</a></li>
+                            <li><a href="#" class="filter-link">Jewelry Sets</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Materials -->
+                    <div class="filter-section">
+                        <div class="filter-header highlighted">Materials</div>
+                        <ul class="filter-list">
+                            <li><a href="#" class="filter-link">Gold</a></li>
+                            <li><a href="#" class="filter-link">Silver</a></li>
+                            <li><a href="#" class="filter-link">Platinum</a></li>
+                            <li><a href="#" class="filter-link">Copper</a></li>
+                            <li><a href="#" class="filter-link">Brass</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Price -->
+                    <div class="filter-section">
+                        <div class="filter-header highlighted">Price</div>
+                        <ul class="filter-list">
+                            <li><a href="#" class="filter-link">Under ₹2,000</a></li>
+                            <li><a href="#" class="filter-link">Medium ₹4,000</a></li>
+                            <li><a href="#" class="filter-link">Over ₹6,000</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Gender -->
+                    <div class="filter-section">
+                        <div class="filter-header">Gender</div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="men">
+                            <label class="form-check-label" for="men">Men</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="women">
+                            <label class="form-check-label" for="women">Women</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="col-lg-9 col-md-8">
+                <div class="row">
+                    <!-- Product 1 -->
+                    <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-category="rings" data-material="gold" data-price="480">
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href="product.html" class="product-link">
+                                <img src="img/2b7d8fcf-f254-44e2-ad50-a4ddd09cfa4a.jpg" alt="Ring" class="img-fluid">
+                                </a>
+                                <div class="heart-icon">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h6 class="product-title">Ring</h6>
+                                <p class="product-subtitle">Love Golden Solskte Ring</p>
+                                <div class="product-rating">
+                                    <span class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </span>
+                                    <span class="rating-number">4.5</span>
+                                </div>
+                                <div class="product-price">₹480</div>
+                                <button class="btn btn-rent-now">Rent Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-category="earrings" data-material="gold" data-price="200">
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href="product.html" class="product-link">
+                                <img src="img/94577f59-387f-4d40-a70a-b9e2ec6cb6b8.jpg" alt="Earrings" class="img-fluid">
+                                </a>
+                                <div class="heart-icon">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h6 class="product-title">Earrings</h6>
+                                <p class="product-subtitle">Gold Minimal Classic Earrings</p>
+                                <div class="product-rating">
+                                    <span class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </span>
+                                    <span class="rating-number">4.5</span>
+                                </div>
+                                <div class="product-price">₹200</div>
+                                <button class="btn btn-rent-now">Rent Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-category="rings" data-material="silver" data-price="600">
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href="product.html" class="product-link">
+                                <img src="img/9a64171f-001b-4a70-84fc-26f8523fe538.jpg" alt="Ring" class="img-fluid">
+                                </a>
+                                <div class="heart-icon">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h6 class="product-title">Ring</h6>
+                                <p class="product-subtitle">Classic Solskte Diamond Ring</p>
+                                <div class="product-rating">
+                                    <span class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </span>
+                                    <span class="rating-number">4.5</span>
+                                </div>
+                                <div class="product-price">₹600</div>
+                                <button class="btn btn-rent-now">Rent Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-category="necklaces" data-material="gold" data-price="700">
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href="product.html" class="product-link">
+                                <img src="img/96f7e362-c017-4572-8614-81e0a20514de.jpg" alt="Necklace" class="img-fluid">
+                                </a>
+                                <div class="heart-icon">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h6 class="product-title">Necklace</h6>
+                                <p class="product-subtitle">Symbolic and intricate Necklace</p>
+                                <div class="product-rating">
+                                    <span class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </span>
+                                    <span class="rating-number">4.5</span>
+                                </div>
+                                <div class="product-price">₹700</div>
+                                <button class="btn btn-rent-now">Rent Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-category="bracelets" data-material="gold" data-price="350">
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href="product.html" class="product-link">
+                                <img src="img/9143f36b-2d47-43d5-8c16-6faa595a9a53.jpg" alt="Bracelet" class="img-fluid">
+                                </a>
+                                <div class="heart-icon">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h6 class="product-title">Bracelet</h6>
+                                <p class="product-subtitle">Gold Featuring Bracelet</p>
+                                <div class="product-rating">
+                                    <span class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </span>
+                                    <span class="rating-number">4.5</span>
+                                </div>
+                                <div class="product-price">₹350</div>
+                                <button class="btn btn-rent-now">Rent Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-category="earrings" data-material="silver" data-price="300">
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href="product.html" class="product-link">
+                                <img src="img/89b0dabd-a869-404a-8622-ff9a7a669af4.jpg" alt="Stud Earrings" class="img-fluid">
+                                </a>
+                                <div class="heart-icon">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h6 class="product-title">Stud Earrings</h6>
+                                <p class="product-subtitle">Stud Stapped in Your Style</p>
+                                <div class="product-rating">
+                                    <span class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </span>
+                                    <span class="rating-number">4.5</span>
+                                </div>
+                                <div class="product-price">₹300</div>
+                                <button class="btn btn-rent-now">Rent Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-category="earrings" data-material="platinum" data-price="600">
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href="product.html" class="product-link">
+                                <img src="img/9236e373-a7f5-4759-ada2-2f3959bd7449.jpg" alt="Earrings" class="img-fluid">
+                                </a>
+                                <div class="heart-icon">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h6 class="product-title">Earrings</h6>
+                                <p class="product-subtitle">Elegant Access to Every Look</p>
+                                <div class="product-rating">
+                                    <span class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </span>
+                                    <span class="rating-number">4.5</span>
+                                </div>
+                                <div class="product-price">₹600</div>
+                                <button class="btn btn-rent-now">Rent Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-category="necklaces" data-material="silver" data-price="700">
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href="product.html" class="product-link">
+                                <img src="img/Product Photography - GRT Jewellery - Kunal Daswani.jpg" alt="Cluster Necklace" class="img-fluid">
+                                </a>
+                                <div class="heart-icon">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h6 class="product-title">Cluster Necklace</h6>
+                                <p class="product-subtitle">Charmed Cubic Zirconia Mat</p>
+                                <div class="product-rating">
+                                    <span class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </span>
+                                    <span class="rating-number">4.5</span>
+                                </div>
+                                <div class="product-price">₹700</div>
+                                <button class="btn btn-rent-now">Rent Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 9 -->
+                    <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-category="bracelets" data-material="gold" data-price="620">
+                        <div class="product-card">
+                            <div class="product-image">
+                                <a href="product.html" class="product-link">
+                                <img src="img/Bridal Earrings Gold Wedding Earrings Vintage….jpg" alt="Charm Bangle" class="img-fluid">
+                                </a>
+                                <div class="heart-icon">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h6 class="product-title">Charm Bangle</h6>
+                                <p class="product-subtitle">Deco Real Garnet Charm Bangle</p>
+                                <div class="product-rating">
+                                    <span class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </span>
+                                    <span class="rating-number">4.5</span>
+                                </div>
+                                <div class="product-price">₹620</div>
+                                <button class="btn btn-rent-now">Rent Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="d-flex justify-content-center mt-4">
+                    <nav aria-label="Page navigation">
+                        <ul class="pagination">
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item"><a class="page-link" href="#">4</a></li>
+                            <li class="page-item">
+                                <a class="page-link" href="#" aria-label="Next">
+                                    <span aria-hidden="true">&gt;</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+     <footer class="bg-light py-4 mt-5">
+      <div class="container">
+        <div class="row">
+          <!-- Mega Jewellery Description -->
+          <div class="col-md-4 mb-3">
+            <h4><i class="bi bi-diamond"></i> Mega Jewellery</h4>
+            <p class="text-muted">
+              Exquisite jewelry crafted with passion, precision, and the finest
+              materials for life’s most precious moments.
+            </p>
+          </div>
+
+          <!-- Collections Links -->
+          <div class="col-md-2 mb-3">
+            <h5>Collections</h5>
+            <ul class="list-unstyled">
+              <li class="mb-3">
+                <a href="#" class="text-muted">Diamond Collection</a>
+              </li>
+              <li class="mb-3">
+                <a href="#" class="text-muted">Gemstone Collection</a>
+              </li>
+              <li class="mb-3">
+                <a href="#" class="text-muted">Pearl Collection</a>
+              </li>
+              <li class="mb-3">
+                <a href="#" class="text-muted">Wedding & Engagement</a>
+              </li>
+              <li class="mb-3">
+                <a href="#" class="text-muted">Limited Editions</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Customer Care Links -->
+          <div class="col-md-2 mb-3">
+            <h5>Customer</h5>
+            <ul class="list-unstyled">
+              <li class="mb-3">
+                <a href="#" class="text-muted">Contact Us</a>
+              </li>
+              <li class="mb-3">
+                <a href="#" class="text-muted">Shipping & Returns</a>
+              </li>
+              <li class="mb-3">
+                <a href="#" class="text-muted">Care & Maintenance</a>
+              </li>
+              <li class="mb-3"><a href="#" class="text-muted">FAQ</a></li>
+              <li class="mb-3"><a href="#" class="text-muted">Warranty</a></li>
+            </ul>
+          </div>
+
+          <!-- About Links -->
+          <div class="col-md-2 mb-3">
+            <h5>About</h5>
+            <ul class="list-unstyled">
+              <li class="mb-3"><a href="#" class="text-muted">Our Story</a></li>
+              <li class="mb-3">
+                <a href="#" class="text-muted">Craftsmanship</a>
+              </li>
+              <li class="mb-3">
+                <a href="#" class="text-muted">Sustainability</a>
+              </li>
+              <li class="mb-3"><a href="#" class="text-muted">Press</a></li>
+              <li class="mb-3"><a href="#" class="text-muted">Careers</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="row mt-4">
+          <div class="col text-center">
+            <p class="text-muted">
+              &copy; 2025 Mega Jewellery. All rights reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+    const heartIcons = document.querySelectorAll('.heart-icon');
+
+    heartIcons.forEach(function (heartIcon) {
+        heartIcon.addEventListener('click', function () {
+            const icon = this.querySelector('i');
+
+            if (icon.classList.contains('far')) {
+                icon.classList.remove('far');
+                icon.classList.add('fas');
+                icon.style.color = '#ff6b6b';
+            } else {
+                icon.classList.remove('fas');
+                icon.classList.add('far');
+                icon.style.color = '#666';
+            }
+        });
+    });
+
+    // Rent Now button functionality
+    const rentNowButtons = document.querySelectorAll('.btn-rent-now');
+
+    rentNowButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            const productTitle = this.closest('.product-info').querySelector('.product-title').textContent;
+            const productPrice = this.closest('.product-info').querySelector('.product-price').textContent;
+
+            alert(`Added to rent: ${productTitle} - ${productPrice}`);
+        });
+    });
+
+    // ✅ Fixed: Product image link now allows navigation
+    const productLinks = document.querySelectorAll('.product-link');
+
+    productLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+            const productTitle = this.closest('.product-card').querySelector('.product-title').textContent;
+            alert(`Viewing details for: ${productTitle}`);
+            // ✅ After alert, browser will navigate to product.html
+        });
+    });
+
+    // Filter links functionality
+    const filterLinks = document.querySelectorAll('.filter-link');
+
+    let activeFilters = {
+        category: null,
+        material: null,
+        price: null
+    };
+
+    filterLinks.forEach(function (link) {
+        link.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            const filterText = this.textContent.toLowerCase();
+            const filterSection = this.closest('.filter-section');
+            const sectionHeader = filterSection.querySelector('.filter-header').textContent.toLowerCase();
+
+            filterSection.querySelectorAll('.filter-link').forEach(function (l) {
+                l.classList.remove('active-filter');
+            });
+
+            if (this.classList.contains('active-filter')) {
+                this.classList.remove('active-filter');
+                if (sectionHeader.includes('categories')) activeFilters.category = null;
+                else if (sectionHeader.includes('materials')) activeFilters.material = null;
+                else if (sectionHeader.includes('price')) activeFilters.price = null;
+            } else {
+                this.classList.add('active-filter');
+
+                if (sectionHeader.includes('categories')) {
+                    activeFilters.category = filterText;
+                } else if (sectionHeader.includes('materials')) {
+                    activeFilters.material = filterText;
+                } else if (sectionHeader.includes('price')) {
+                    activeFilters.price = filterText;
+                }
+            }
+
+            applyFilters();
+        });
+    });
+
+    function applyFilters() {
+        const products = document.querySelectorAll('.product-item');
+
+        products.forEach(function (product) {
+            let showProduct = true;
+
+            if (activeFilters.category) {
+                const productCategory = product.getAttribute('data-category');
+                if (productCategory !== activeFilters.category) {
+                    showProduct = false;
+                }
+            }
+
+            if (activeFilters.material && showProduct) {
+                const productMaterial = product.getAttribute('data-material');
+                if (productMaterial !== activeFilters.material) {
+                    showProduct = false;
+                }
+            }
+
+            if (activeFilters.price && showProduct) {
+                const productPrice = parseInt(product.getAttribute('data-price'));
+                let priceMatch = false;
+
+                if (activeFilters.price.includes('under ₹2,000')) {
+                    priceMatch = productPrice < 2000;
+                } else if (activeFilters.price.includes('medium ₹4,000')) {
+                    priceMatch = productPrice >= 2000 && productPrice <= 4000;
+                } else if (activeFilters.price.includes('over ₹6,000')) {
+                    priceMatch = productPrice > 6000;
+                }
+
+                if (!priceMatch) {
+                    showProduct = false;
+                }
+            }
+
+            if (showProduct) {
+                product.classList.remove('hidden');
+            } else {
+                product.classList.add('hidden');
+            }
+        });
+
+        updateProductCount();
+    }
+
+    function updateProductCount() {
+        const visibleProducts = document.querySelectorAll('.product-item:not(.hidden)');
+        const productsGrid = document.querySelector('.col-lg-9 .row');
+
+        const existingMessage = document.querySelector('.no-products-message');
+        if (existingMessage) {
+            existingMessage.remove();
+        }
+
+        if (visibleProducts.length === 0) {
+            const noProductsMessage = document.createElement('div');
+            noProductsMessage.className = 'col-12 text-center no-products-message';
+            noProductsMessage.innerHTML = `
+                <div class="alert alert-info" role="alert">
+                    <h5>No products found</h5>
+                    <p>Try adjusting your filters to see more products.</p>
+                    <button class="btn btn-primary" onclick="clearAllFilters()">Clear All Filters</button>
+                </div>
+            `;
+            productsGrid.appendChild(noProductsMessage);
+        }
+    }
+
+    // Clear All Filters function (called by button)
+    window.clearAllFilters = function () {
+        activeFilters = {
+            category: null,
+            material: null,
+            price: null
+        };
+
+        document.querySelectorAll('.filter-link').forEach(function (link) {
+            link.classList.remove('active-filter');
+        });
+
+        document.querySelectorAll('.product-item').forEach(function (product) {
+            product.classList.remove('hidden');
+        });
+
+        const existingMessage = document.querySelector('.no-products-message');
+        if (existingMessage) {
+            existingMessage.remove();
+        }
+    };
+
+    // Checkbox functionality (Gender filters)
+    const genderCheckboxes = document.querySelectorAll('input[type="checkbox"]');
+
+    genderCheckboxes.forEach(function (checkbox) {
+        checkbox.addEventListener('change', function () {
+            const gender = this.nextElementSibling.textContent;
+            if (this.checked) {
+                console.log('Filter by gender:', gender);
+            } else {
+                console.log('Remove gender filter:', gender);
+            }
+        });
+    });
+
+    // Pagination functionality
+    const pageLinks = document.querySelectorAll('.page-link');
+
+    pageLinks.forEach(function (link) {
+        link.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            document.querySelectorAll('.page-item').forEach(function (item) {
+                item.classList.remove('active');
+            });
+
+            if (!this.getAttribute('aria-label')) {
+                this.parentElement.classList.add('active');
+            }
+
+            const pageNumber = this.textContent;
+            if (pageNumber && pageNumber !== '>' && pageNumber !== '<') {
+                console.log('Navigate to page:', pageNumber);
+            }
+        });
+    });
+});
+
+// Style for active filters and hidden products
+const style = document.createElement('style');
+style.textContent = `
+    .filter-link.active-filter {
+        color: #007bff;
+        font-weight: bold;
+        background-color: #f8f9fa;
+        padding: 5px 10px;
+        border-radius: 4px;
+    }
+    .product-item.hidden {
+        display: none !important;
+    }
+`;
+document.head.appendChild(style);
+
+// Responsive sidebar toggle for mobile
+function createMobileFilterToggle() {
+    if (window.innerWidth <= 767) {
+        const sidebar = document.querySelector('.filter-sidebar');
+        const toggleBtn = document.createElement('button');
+        toggleBtn.className = 'btn btn-outline-primary d-md-none mb-3';
+        toggleBtn.textContent = 'Show Filters';
+        toggleBtn.style.width = '100%';
+
+        const productsCol = document.querySelector('.col-lg-9');
+        productsCol.insertBefore(toggleBtn, productsCol.firstChild);
+
+        toggleBtn.addEventListener('click', function () {
+            if (sidebar.style.display === 'none' || sidebar.style.display === '') {
+                sidebar.style.display = 'block';
+                this.textContent = 'Hide Filters';
+            } else {
+                sidebar.style.display = 'none';
+                this.textContent = 'Show Filters';
+            }
+        });
+
+        sidebar.style.display = 'none';
+    }
+}
+
+// Mobile toggle logic on load and resize
+window.addEventListener('load', createMobileFilterToggle);
+window.addEventListener('resize', function () {
+    const existingToggle = document.querySelector('.btn.d-md-none');
+    if (existingToggle) {
+        existingToggle.remove();
+    }
+    createMobileFilterToggle();
+});
+
+</script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
